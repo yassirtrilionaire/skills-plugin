@@ -7,7 +7,7 @@ description: Save any prompt verbatim as a reusable asset in any project you nam
 
 ## When to use it
 
-Rida hands over a prompt and asks to save it as a reusable asset with the wrapper "SAVE THIS PROMPT AS A REUSABLE ASSET (UPDATE)", with the real prompt pasted inside, and names the Project where it should live, plus optionally a Page inside that Project. Treat the pasted text as the payload and run everything in one go.
+The user hands over a prompt and asks to save it as a reusable asset with the wrapper "SAVE THIS PROMPT AS A REUSABLE ASSET (UPDATE)", with the real prompt pasted inside, and names the Project where it should live, plus optionally a Page inside that Project. Treat the pasted text as the payload and run everything in one go.
 
 ## Steps, in order
 
@@ -43,7 +43,7 @@ At the end, one line: "✅ المهمة سالات: [شنو واجد و فين]"
 - If one part cannot be done, say it in one line and finish the rest.
 - Never ask for a password or a code.
 - Never change or delete another prompt's page or files, and never touch anything outside the named Project.
-- Nothing invented: no tag, no description, no date that did not come from Rida or from the prompt itself.
+- Nothing invented: no tag, no description, no date that did not come from the user or from the prompt itself.
 - Keep his naming and his language. Do not rename his folders.
 
 ## Done means
