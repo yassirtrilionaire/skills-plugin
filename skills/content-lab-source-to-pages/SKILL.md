@@ -7,7 +7,7 @@ description: Turns one video, post or site into a source page plus one page per 
 
 ## When to use it
 
-Rida sends one source (video, post or site) and wants only what its creator said and used turned into knowledge pages in CONTENT LAB.
+The user sends one source (video, post or site) and wants only what its creator said and used turned into knowledge pages in CONTENT LAB.
 
 ## Steps, in order
 

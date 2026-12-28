@@ -7,7 +7,7 @@ description: Reads an AntiGem security quiz screenshot, picks the right answer b
 
 ## When to use it
 
-Rida sends a screenshot of the AntiGem (AI coding agents) security quiz and wants, for every question, the answer to pick and the reason behind it in Darija. Treat the screenshot as the input and answer question by question.
+The user sends a screenshot of the AntiGem (AI coding agents) security quiz and wants, for every question, the answer to pick and the reason behind it in Darija. Treat the screenshot as the input and answer question by question.
 
 ## Steps, in order
 
