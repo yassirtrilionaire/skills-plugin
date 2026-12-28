@@ -5,7 +5,7 @@ description: "Rank every qualifying organic TikTok clipping campaign launched in
 
 French version, kept separate from the US one: every campaign is judged on a French audience (France first, then Belgium, Switzerland, Luxembourg and Monaco). Do not reuse the US rules here.
 
-Rida asks for the Content Rewards ranking report in 20-day mode for a French audience: every qualifying organic TikTok clipping campaign launched today plus the previous 19 days, ranked, then the TOP 3, saved into his Notion and Drive project. TARGET DAY is automatic: check today's real date, month and year yourself; he never gives the date. Use his authenticated Content Rewards account and the Discover page with sort=newest.
+The user asks for the Content Rewards ranking report in 20-day mode for a French audience: every qualifying organic TikTok clipping campaign launched today plus the previous 19 days, ranked, then the TOP 3, saved into his Notion and Drive project. TARGET DAY is automatic: check today's real date, month and year yourself; he never gives the date. Use his authenticated Content Rewards account and the Discover page with sort=newest.
 
 TASK: Content Rewards campaign ranking report (20-DAY MODE)
 
