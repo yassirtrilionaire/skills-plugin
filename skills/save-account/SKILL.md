@@ -1,13 +1,13 @@
 ---
 name: save-account
-description: Save one account's info in the 🔐 ACCOUNT HUB project by platform and account number, with a Notion page and matching TXT and PDF in Drive, while leaving passwords for Rida to fill in himself.
+description: Save one account's info in the 🔐 ACCOUNT HUB project by platform and account number, with a Notion page and matching TXT and PDF in Drive, while leaving passwords for the user to fill in himself.
 ---
 
 # Save account info (one account)
 
 ## When to use it
 
-Rida hands over one account to save: the platform, account number, username, email, phone number, account link, and optional Google Authenticator. Everything goes into 🔐 ACCOUNT HUB | All Accounts. Keep one page per platform and account number, always up to date. Leave passwords for him to fill in himself.
+The user hands over one account to save: the platform, account number, username, email, phone number, account link, and optional Google Authenticator. Everything goes into 🔐 ACCOUNT HUB | All Accounts. Keep one page per platform and account number, always up to date. Leave passwords for him to fill in himself.
 
 ## Steps, in order
 
