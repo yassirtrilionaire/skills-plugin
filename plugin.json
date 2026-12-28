@@ -9,7 +9,7 @@
     "Use the campaign-picker skill to pick the best campaigns from my two latest reports",
     "Use the save-prompt-as-asset skill to save a prompt I paste"
   ],
-  "repository": "https://github.com/chridalife/skills-plugin",
+  "repository": "https://github.com/yassirtrilionaire/skills-plugin",
   "keywords": [
     "content-rewards",
     "clipping",
