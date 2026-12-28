@@ -7,7 +7,7 @@ description: Add apps and websites to the right page of My Essential Apps Pack, 
 
 ## When to use it
 
-Rida hands over one or more apps or websites, mixed together and in any order, and wants each one added to the right page of the project 📲 My Essential Apps Pack: apps on the apps page, websites on the websites page. Treat [ITEMS] as the payload and [PROJECT] as the target project, which defaults to 📲 My Essential Apps Pack when it is empty.
+The user hands over one or more apps or websites, mixed together and in any order, and wants each one added to the right page of the project 📲 My Essential Apps Pack: apps on the apps page, websites on the websites page. Treat [ITEMS] as the payload and [PROJECT] as the target project, which defaults to 📲 My Essential Apps Pack when it is empty.
 
 ## Pages
 
