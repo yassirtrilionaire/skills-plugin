@@ -7,7 +7,7 @@ description: Takes one existing prompt and one change, applies only that change,
 
 ## When to use it
 
-Rida hands over an old prompt plus one change he wants in it, and wants the new prompt back whole, ready to copy, with a short list of what changed. Treat the prompt he pastes as the payload and the change he writes as the only thing to apply.
+The user hands over an old prompt plus one change he wants in it, and wants the new prompt back whole, ready to copy, with a short list of what changed. Treat the prompt he pastes as the payload and the change he writes as the only thing to apply.
 
 ## Steps, in order
 
